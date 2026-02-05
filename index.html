@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Neuroprosthetics From and Beyond Restoration — AH 2026 Workshop</title>
+  <meta name="description" content="Workshop at Augmented Humans 2026 on neuroprosthetics across restoration, adaptive interfaces, and constrained augmentation. Invited talks, lightning talks, breakout discussions, and a community perspective paper." />
+  <meta name="keywords" content="neuroprosthetics, augmented humans, sensory restoration, adaptive interfaces, neural decoding, brain-computer interfaces, augmentation" />
+  <meta property="og:title" content="Neuroprosthetics From and Beyond Restoration — AH 2026 Workshop" />
+  <meta property="og:description" content="A half-day academic workshop at Augmented Humans 2026 on sensory recovery, adaptive neuroprosthetics, and safe pathways to augmentation." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="demo_institutional_banners.png" />
+  <link rel="icon" type="image/png" href="demo_institutional_banners.png" />
+
+  <link rel="stylesheet" href="assets/styles.css" />
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="font-sans text-slate-800 antialiased" data-page="home">
+  <nav class="sticky-nav">
+    <div class="site-max mx-auto px-6 py-4 flex items-center justify-between">
+      <a href="index.html" class="text-[15px] font-semibold tracking-tight">AH 2026 Workshop</a>
+      <div class="hidden md:flex items-center gap-8 text-sm">
+        <a class="nav-link" data-nav="home" href="index.html">Home</a>
+        <a class="nav-link" data-nav="call" href="call.html">Call for Participation</a>
+        <a class="nav-link" data-nav="schedule" href="schedule.html">Schedule</a>
+        <a class="nav-link" data-nav="submission" href="submission.html">Submission</a>
+        <a class="nav-link" data-nav="organizers" href="organizers.html">Organizers</a>
+      </div>
+      <button id="mobile-menu-btn" class="md:hidden p-2" onclick="toggleMobileMenu()" aria-label="Toggle navigation">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" /></svg>
+      </button>
+    </div>
+    <div id="mobile-menu" class="hidden md:hidden border-t border-slate-200 bg-white px-6 pb-6">
+      <div class="flex flex-col gap-3 pt-4 text-sm">
+        <a class="nav-link" data-nav="home" href="index.html">Home</a>
+        <a class="nav-link" data-nav="call" href="call.html">Call for Participation</a>
+        <a class="nav-link" data-nav="schedule" href="schedule.html">Schedule</a>
+        <a class="nav-link" data-nav="submission" href="submission.html">Submission</a>
+        <a class="nav-link" data-nav="organizers" href="organizers.html">Organizers</a>
+      </div>
+    </div>
+  </nav>
+
+  <section class="hero">
+    <div class="site-max mx-auto px-6 hero-grid items-start">
+      <div class="reveal">
+        <div class="accent-divider"></div>
+        <span class="badge mb-4">Augmented Humans 2026 Workshop</span>
+        <h1 class="hero-title">Neuroprosthetics From and Beyond Restoration</h1>
+        <p class="hero-subtitle">Sensory Recovery, Adaptive Interfaces, and the Path to Augmentation</p>
+        <p class="hero-lead">This workshop examines neuroprosthetics across the continuum from sensory restoration and assistive interfaces to carefully constrained augmentation. We focus on user-specific AI models, co-adaptive control, and ethical design requirements that enable stable, safe, and interpretable neural interfaces.</p>
+        <p class="text-sm text-slate-600 mb-6">Augmented Humans 2026 · Location TBD · Half-day workshop</p>
+        <div class="flex flex-wrap gap-3 mb-8">
+          <a href="call.html" class="btn btn-primary">Call for Participation</a>
+          <a href="schedule.html" class="btn btn-secondary">Schedule</a>
+          <a href="organizers.html" class="btn btn-secondary">Organizers</a>
+          <a href="submission.html" class="btn btn-secondary">Submission Info</a>
+        </div>
+        <div class="flex flex-wrap gap-2">
+          <span class="chip">Sensory Restoration</span>
+          <span class="chip">Adaptive Interfaces</span>
+          <span class="chip">Closed-loop Neurotech</span>
+          <span class="chip">Ethics & Governance</span>
+        </div>
+      </div>
+      <div class="reveal">
+        <div class="card">
+          <h3 class="text-lg font-medium mb-2">Workshop at a glance</h3>
+          <ul class="text-sm fade-text leading-relaxed">
+            <li>Half-day, in-person session with invited and contributed talks</li>
+            <li>Structured breakout discussions across four tracks</li>
+            <li>Community-authored perspective &amp; opinion paper outcome</li>
+            <li>Remote fallback for invited talks if needed</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="py-20 border-t border-slate-200">
+    <div class="site-max mx-auto px-6">
+      <div class="section-header reveal">
+        <div class="accent-rule"></div>
+        <h2 class="section-title">Background and Relevance</h2>
+        <p class="section-intro">Neuroprosthetics is shifting from isolated function restoration toward adaptive systems that interact with ongoing neural dynamics.</p>
+      </div>
+      <div class="grid-two">
+        <p class="fade-text">Recent advances in neural decoding, stimulation technologies, and machine learning enable a broader continuum: from restoration, through assistive and co-adaptive interfaces, toward constrained forms of perceptual and cognitive augmentation. This transition brings open challenges such as long-term stability, personalization, meaningful representation of non-natural information, and ethical and regulatory constraints.</p>
+        <p class="fade-text">Progress depends on tight integration across neuroscience, AI, HCI, and clinical practice. This workshop unifies those perspectives in a problem-driven format, asking how user-specific AI, co-adaptive control, and explicit design constraints can deliver stable and safe neuroprosthetics without compromising agency and trust.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="py-20 section-slab">
+    <div class="site-max mx-auto px-6">
+      <div class="section-header reveal">
+        <div class="accent-rule"></div>
+        <h2 class="section-title">Workshop Content and Format</h2>
+        <p class="section-intro">An interactive in-person session combining invited talks, lightning talks, and structured discussions.</p>
+      </div>
+      <div class="grid-three">
+        <article class="card reveal">
+          <h3 class="text-lg font-medium mb-2">Invited Talks</h3>
+          <p class="text-sm fade-text">3–4 invited talks (20–30 minutes each) from leaders in sensory restoration, closed-loop neuroprosthetics, augmentation, and neuroethics.</p>
+        </article>
+        <article class="card reveal">
+          <h3 class="text-lg font-medium mb-2">Lightning Talks</h3>
+          <p class="text-sm fade-text">Accepted submissions are presented as 5–10 minute lightning talks to maximize participation and cross-disciplinary exchange.</p>
+        </article>
+        <article class="card reveal">
+          <h3 class="text-lg font-medium mb-2">Breakout Discussions</h3>
+          <p class="text-sm fade-text">Small-group, structured discussions generate concrete bullet points and tables for a community perspective paper.</p>
+        </article>
+      </div>
+      <p class="text-sm fade-text mt-6">If an invited speaker cannot attend on-site, we will enable a remote talk and Q&amp;A component.</p>
+    </div>
+  </section>
+
+  <section class="py-20 border-t border-slate-200">
+    <div class="site-max mx-auto px-6">
+      <div class="section-header reveal">
+        <div class="accent-rule"></div>
+        <h2 class="section-title">Workshop Tracks / Themes</h2>
+        <p class="section-intro">Four focused tracks structure discussion and outputs for the perspective paper.</p>
+      </div>
+      <div class="grid-two">
+        <article class="card reveal">
+          <h3 class="text-lg font-medium mb-2">Track A: Sensory Restoration</h3>
+          <p class="text-sm fade-text mb-3">State of the art, bottlenecks, and evaluation metrics in sensory recovery.</p>
+          <ul class="track-list">
+            <li>Validated paradigms and clinical constraints</li>
+            <li>Long-term stability, biocompatibility, failure modes</li>
+            <li>Perceptual learning, calibration drift, variability</li>
+            <li>Restoration metrics and information bandwidth benchmarks</li>
+          </ul>
+        </article>
+        <article class="card reveal">
+          <h3 class="text-lg font-medium mb-2">Track B: Closed-loop / AI / Co-adaptive Systems</h3>
+          <p class="text-sm fade-text mb-3">Adaptive neuroprosthetics that improve performance without sacrificing safety or agency.</p>
+          <ul class="track-list">
+            <li>User-specific models and digital twin approaches</li>
+            <li>Drift-aware decoding–stimulation architectures</li>
+            <li>AI safety in neural stimulation</li>
+            <li>Scalable calibration and inter-subject generalization</li>
+          </ul>
+        </article>
+        <article class="card reveal">
+          <h3 class="text-lg font-medium mb-2">Track C: Augmentation & Extended Encoding</h3>
+          <p class="text-sm fade-text mb-3">What non-natural or transformed information can be delivered safely and usefully?</p>
+          <ul class="track-list">
+            <li>Continuum from restoration to augmentation</li>
+            <li>Encoding strategies for non-natural information</li>
+            <li>Augmentation through filtering or modulation</li>
+            <li>Feasibility and safety boundaries</li>
+          </ul>
+        </article>
+        <article class="card reveal">
+          <h3 class="text-lg font-medium mb-2">Track D: Ethical Constraints as Design Requirements</h3>
+          <p class="text-sm fade-text mb-3">Governance, legal, and societal constraints for adaptive neurotechnology.</p>
+          <ul class="track-list">
+            <li>User agency, trust, and neural data ownership</li>
+            <li>Identity, consent, and long-term safety</li>
+            <li>Equity, access, and liability</li>
+            <li>Hype vs. reality in augmentation claims</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="py-20 section-slab">
+    <div class="site-max mx-auto px-6">
+      <div class="section-header reveal">
+        <div class="accent-rule"></div>
+        <h2 class="section-title">Schedule Overview</h2>
+        <p class="section-intro">Proposed half-day program (total duration: ~5 hours).</p>
+      </div>
+      <div class="table-wrap reveal">
+        <table class="schedule-table">
+          <thead>
+            <tr>
+              <th>Duration</th>
+              <th>Session</th>
+              <th>Notes</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>10 min</td>
+              <td>Welcome &amp; workshop overview</td>
+              <td>Scope, goals, and structure</td>
+            </tr>
+            <tr>
+              <td>90 min</td>
+              <td>Invited talks (3–4 × 15–20 min)</td>
+              <td>State-of-the-art across tracks</td>
+            </tr>
+            <tr>
+              <td>Up to 90 min</td>
+              <td>Contributed lightning talks (5–10 min)</td>
+              <td>Accepted submissions</td>
+            </tr>
+            <tr>
+              <td>20 min</td>
+              <td>Break</td>
+              <td>Networking</td>
+            </tr>
+            <tr>
+              <td>60 min</td>
+              <td>Breakout discussions (Tracks A–D)</td>
+              <td>Perspective paper synthesis</td>
+            </tr>
+            <tr>
+              <td>45 min</td>
+              <td>Plenary synthesis &amp; closing</td>
+              <td>Commitments and next steps</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="mt-6">
+        <a href="schedule.html" class="btn btn-secondary">View full schedule</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="py-20 border-t border-slate-200">
+    <div class="site-max mx-auto px-6 grid-two">
+      <div>
+        <div class="section-header reveal">
+          <div class="accent-rule"></div>
+          <h2 class="section-title">Call for Participation</h2>
+          <p class="section-intro">We invite researchers and practitioners to contribute to a focused, interdisciplinary workshop at Augmented Humans 2026.</p>
+        </div>
+        <p class="fade-text">Submissions should address sensory restoration, adaptive neuroprosthetics, information encoding for augmentation, or ethical constraints as system requirements. Contributions may be position papers, work-in-progress reports, or focused problem statements.</p>
+        <div class="mt-6">
+          <a href="call.html" class="btn btn-primary">Read the CFP</a>
+        </div>
+      </div>
+      <div class="date-box reveal">
+        <h3>Important Dates</h3>
+        <ul>
+          <li>Submission deadline: TBD</li>
+          <li>Notification of acceptance: TBD</li>
+          <li>Camera-ready: TBD</li>
+          <li>Workshop date: TBD</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="py-20 section-slab">
+    <div class="site-max mx-auto px-6">
+      <div class="section-header reveal">
+        <div class="accent-rule"></div>
+        <h2 class="section-title">Goals and Outcomes</h2>
+        <p class="section-intro">A structured, outcome-driven workshop focused on a community perspective paper.</p>
+      </div>
+      <p class="fade-text">The workshop aims to (i) assess state-of-the-art and limitations in sensory restoration, (ii) identify requirements for adaptive and closed-loop systems, (iii) clarify feasible augmentation pathways through encoding design, and (iv) articulate ethical, regulatory, and governance constraints. These goals will be addressed through the four tracks, each producing concrete bullet points and tables for synthesis.</p>
+      <p class="fade-text">The primary outcome is a curated perspective paper, provisionally titled “Neuroprosthetics From and Beyond Restoration: Sensory Recovery, Adaptive Interfaces, and the Path to Augmentation,” to be submitted to arXiv/bioRxiv with the option of a peer-reviewed extension.</p>
+    </div>
+  </section>
+
+  <section class="py-20 border-t border-slate-200">
+    <div class="site-max mx-auto px-6">
+      <div class="section-header reveal">
+        <div class="accent-rule"></div>
+        <h2 class="section-title">Organizer Bios (Preview)</h2>
+        <p class="section-intro">Interdisciplinary organizers spanning neuroengineering, AI, and clinical neurotechnology.</p>
+      </div>
+      <div class="grid-five">
+        <article class="card organizer-card reveal">
+          <img class="organizer-photo" src="organisers_pictures/yagmur-gucluturk.jpg" alt="Yağmur Güçlütürk" />
+          <div>
+            <h3 class="text-base font-medium">Yağmur Güçlütürk</h3>
+            <p class="text-xs text-slate-500 mb-1">Donders Institute, Radboud University</p>
+          </div>
+        </article>
+        <article class="card organizer-card reveal">
+          <img class="organizer-photo" src="organisers_pictures/antonio.jpg" alt="Antonio Lozano" />
+          <div>
+            <h3 class="text-base font-medium">Antonio Lozano</h3>
+            <p class="text-xs text-slate-500 mb-1">University Miguel Hernández</p>
+          </div>
+        </article>
+        <article class="card organizer-card reveal">
+          <img class="organizer-photo" src="organisers_pictures/katja.jpg" alt="Katja Seeliger" />
+          <div>
+            <h3 class="text-base font-medium">Katja Seeliger</h3>
+            <p class="text-xs text-slate-500 mb-1">MLU Halle-Wittenberg &amp; MPI-CBS</p>
+          </div>
+        </article>
+        <article class="card organizer-card reveal">
+          <img class="organizer-photo" src="organisers_pictures/aleksandr.png" alt="Aleksandr Kovalev" />
+          <div>
+            <h3 class="text-base font-medium">Aleksandr Kovalev</h3>
+            <p class="text-xs text-slate-500 mb-1">University Miguel Hernández</p>
+          </div>
+        </article>
+        <article class="card organizer-card reveal">
+          <img class="organizer-photo" src="organisers_pictures/umut.png" alt="Umut Güçlü" />
+          <div>
+            <h3 class="text-base font-medium">Umut Güçlü</h3>
+            <p class="text-xs text-slate-500 mb-1">Donders Institute, Radboud University</p>
+          </div>
+        </article>
+      </div>
+      <div class="mt-6">
+        <a href="organizers.html" class="btn btn-secondary">Meet all organizers</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="py-20 section-slab">
+    <div class="site-max mx-auto px-6 grid-two">
+      <div>
+        <div class="section-header reveal">
+          <div class="accent-rule"></div>
+          <h2 class="section-title">Recruitment, Reviewing &amp; Inclusivity</h2>
+          <p class="section-intro">A small, focused cohort with inclusive recruitment and transparent review criteria.</p>
+        </div>
+        <p class="fade-text">We aim to host up to 20 on-site participants, including organizers. Submissions will be reviewed by at least two organizers for relevance, clarity, and contribution to discussion rather than novelty alone. Early-career researchers and PhD students are explicitly encouraged, and discussions will be actively moderated to ensure balanced participation.</p>
+      </div>
+      <div>
+        <div class="section-header reveal">
+          <div class="accent-rule"></div>
+          <h2 class="section-title">On-site Requirements</h2>
+          <p class="section-intro">Logistics to support interactive group work.</p>
+        </div>
+        <ul class="track-list">
+          <li>Projector and screen</li>
+          <li>Audio equipment for speakers</li>
+          <li>Power sockets for participants</li>
+          <li>Movable seating for breakout discussions</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="py-16 border-t border-slate-200">
+    <div class="site-max mx-auto px-6 reveal">
+      <img src="demo_institutional_banners.png" alt="Organizer institutions" class="banner-img" />
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="site-max mx-auto px-6 flex flex-col md:flex-row md:items-center md:justify-between gap-6">
+      <p class="text-sm">© <span id="year">2026</span> Neuroprosthetics From and Beyond Restoration Workshop</p>
+      <div class="footer-links">
+        <a href="submission.html">Submission</a>
+        <a href="organizers.html">Contact</a>
+        <a href="https://augmented-humans.org" target="_blank" rel="noopener">Conference site</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/app.js"></script>
+</body>
+</html>

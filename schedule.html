@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Schedule — Neuroprosthetics Workshop (AH 2026)</title>
+  <meta name="description" content="Workshop schedule and on-site requirements for the AH 2026 neuroprosthetics workshop." />
+  <meta name="keywords" content="workshop schedule, neuroprosthetics, augmented humans" />
+  <meta property="og:title" content="Schedule — Neuroprosthetics Workshop" />
+  <meta property="og:description" content="Half-day schedule, sessions, and on-site requirements." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="demo_institutional_banners.png" />
+  <link rel="icon" type="image/png" href="demo_institutional_banners.png" />
+
+  <link rel="stylesheet" href="assets/styles.css" />
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="font-sans text-slate-800 antialiased" data-page="schedule">
+  <nav class="sticky-nav">
+    <div class="site-max mx-auto px-6 py-4 flex items-center justify-between">
+      <a href="index.html" class="text-[15px] font-semibold tracking-tight">AH 2026 Workshop</a>
+      <div class="hidden md:flex items-center gap-8 text-sm">
+        <a class="nav-link" data-nav="home" href="index.html">Home</a>
+        <a class="nav-link" data-nav="call" href="call.html">Call for Participation</a>
+        <a class="nav-link" data-nav="schedule" href="schedule.html">Schedule</a>
+        <a class="nav-link" data-nav="submission" href="submission.html">Submission</a>
+        <a class="nav-link" data-nav="organizers" href="organizers.html">Organizers</a>
+      </div>
+      <button id="mobile-menu-btn" class="md:hidden p-2" onclick="toggleMobileMenu()" aria-label="Toggle navigation">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" /></svg>
+      </button>
+    </div>
+    <div id="mobile-menu" class="hidden md:hidden border-t border-slate-200 bg-white px-6 pb-6">
+      <div class="flex flex-col gap-3 pt-4 text-sm">
+        <a class="nav-link" data-nav="home" href="index.html">Home</a>
+        <a class="nav-link" data-nav="call" href="call.html">Call for Participation</a>
+        <a class="nav-link" data-nav="schedule" href="schedule.html">Schedule</a>
+        <a class="nav-link" data-nav="submission" href="submission.html">Submission</a>
+        <a class="nav-link" data-nav="organizers" href="organizers.html">Organizers</a>
+      </div>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <div class="site-max mx-auto px-6 max-w-3xl reveal">
+      <div class="accent-divider"></div>
+      <h1 class="hero-title">Schedule</h1>
+      <p class="hero-lead">Proposed half-day format (total duration: ~5 hours). Exact times will align with the conference program.</p>
+    </div>
+  </header>
+
+  <main class="pb-24">
+    <section class="py-12">
+      <div class="site-max mx-auto px-6">
+        <div class="table-wrap reveal">
+          <table class="schedule-table">
+            <thead>
+              <tr>
+                <th>Duration</th>
+                <th>Session</th>
+                <th>Details</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>10 min</td>
+                <td>Welcome &amp; workshop overview</td>
+                <td>Scope, goals, and structure</td>
+              </tr>
+              <tr>
+                <td>90 min</td>
+                <td>Invited talks (3–4 × 15–20 min)</td>
+                <td>Leaders in restoration, adaptive interfaces, augmentation, ethics</td>
+              </tr>
+              <tr>
+                <td>Up to 90 min</td>
+                <td>Contributed lightning talks (5–10 min)</td>
+                <td>Accepted submissions</td>
+              </tr>
+              <tr>
+                <td>20 min</td>
+                <td>Break</td>
+                <td>Networking</td>
+              </tr>
+              <tr>
+                <td>60 min</td>
+                <td>Breakout discussions (Tracks A–D)</td>
+                <td>Structured synthesis for perspective paper</td>
+              </tr>
+              <tr>
+                <td>45 min</td>
+                <td>Plenary synthesis &amp; closing</td>
+                <td>Key outcomes and next steps</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-12 section-slab">
+      <div class="site-max mx-auto px-6 grid-two">
+        <div>
+          <div class="section-header reveal">
+            <div class="accent-rule"></div>
+            <h2 class="section-title">On-site Requirements</h2>
+          </div>
+          <ul class="track-list">
+            <li>Projector and screen</li>
+            <li>Audio equipment for speakers</li>
+            <li>Power sockets for participants</li>
+            <li>Movable seating for breakout discussions</li>
+          </ul>
+        </div>
+        <div>
+          <div class="section-header reveal">
+            <div class="accent-rule"></div>
+            <h2 class="section-title">Remote Fallback</h2>
+          </div>
+          <p class="fade-text">If an invited speaker cannot attend on-site, we will enable a remote talk and Q&amp;A component while keeping the workshop primarily in-person.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="site-max mx-auto px-6 flex flex-col md:flex-row md:items-center md:justify-between gap-6">
+      <p class="text-sm">© <span id="year">2026</span> Neuroprosthetics From and Beyond Restoration Workshop</p>
+      <div class="footer-links">
+        <a href="submission.html">Submission</a>
+        <a href="organizers.html">Contact</a>
+        <a href="https://augmented-humans.org" target="_blank" rel="noopener">Conference site</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Call for Participation — Neuroprosthetics Workshop (AH 2026)</title>
+  <meta name="description" content="Call for Participation for the AH 2026 workshop on neuroprosthetics across restoration, adaptive interfaces, and constrained augmentation." />
+  <meta name="keywords" content="call for participation, neuroprosthetics, augmented humans, workshop" />
+  <meta property="og:title" content="Call for Participation — Neuroprosthetics Workshop" />
+  <meta property="og:description" content="Submit 1–2 page workshop papers for the AH 2026 neuroprosthetics workshop." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="demo_institutional_banners.png" />
+  <link rel="icon" type="image/png" href="demo_institutional_banners.png" />
+
+  <link rel="stylesheet" href="assets/styles.css" />
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="font-sans text-slate-800 antialiased" data-page="call">
+  <nav class="sticky-nav">
+    <div class="site-max mx-auto px-6 py-4 flex items-center justify-between">
+      <a href="index.html" class="text-[15px] font-semibold tracking-tight">AH 2026 Workshop</a>
+      <div class="hidden md:flex items-center gap-8 text-sm">
+        <a class="nav-link" data-nav="home" href="index.html">Home</a>
+        <a class="nav-link" data-nav="call" href="call.html">Call for Participation</a>
+        <a class="nav-link" data-nav="schedule" href="schedule.html">Schedule</a>
+        <a class="nav-link" data-nav="submission" href="submission.html">Submission</a>
+        <a class="nav-link" data-nav="organizers" href="organizers.html">Organizers</a>
+      </div>
+      <button id="mobile-menu-btn" class="md:hidden p-2" onclick="toggleMobileMenu()" aria-label="Toggle navigation">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" /></svg>
+      </button>
+    </div>
+    <div id="mobile-menu" class="hidden md:hidden border-t border-slate-200 bg-white px-6 pb-6">
+      <div class="flex flex-col gap-3 pt-4 text-sm">
+        <a class="nav-link" data-nav="home" href="index.html">Home</a>
+        <a class="nav-link" data-nav="call" href="call.html">Call for Participation</a>
+        <a class="nav-link" data-nav="schedule" href="schedule.html">Schedule</a>
+        <a class="nav-link" data-nav="submission" href="submission.html">Submission</a>
+        <a class="nav-link" data-nav="organizers" href="organizers.html">Organizers</a>
+      </div>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <div class="site-max mx-auto px-6 max-w-3xl reveal">
+      <div class="accent-divider"></div>
+      <h1 class="hero-title">Call for Participation</h1>
+      <p class="hero-lead">We invite researchers and practitioners to participate in a half-day workshop at Augmented Humans 2026 exploring neuroprosthetics and neurotech across the continuum of sensory restoration, adaptive assistance, and constrained augmentation.</p>
+    </div>
+  </header>
+
+  <main class="pb-24">
+    <section class="py-12">
+      <div class="site-max mx-auto px-6 grid-two">
+        <div>
+          <div class="section-header reveal">
+            <div class="accent-rule"></div>
+            <h2 class="section-title">Themes of Interest</h2>
+            <p class="section-intro">The workshop focuses on concrete technical, representational, and ethical challenges in building stable, user-specific, and responsible neuroprosthetic systems.</p>
+          </div>
+          <ul class="track-list">
+            <li>Sensory and cognitive restoration: state of the art, bottlenecks, and evaluation metrics</li>
+            <li>Adaptive and closed-loop neuroprosthetics, including AI-driven decoding–stimulation systems</li>
+            <li>Representation and encoding for non-natural or high-level information</li>
+            <li>Ethical, legal, and societal factors as system design requirements</li>
+          </ul>
+        </div>
+        <div class="date-box reveal">
+          <h3>Important Dates</h3>
+          <ul>
+            <li>Submission deadline: TBD</li>
+            <li>Notification of acceptance: TBD</li>
+            <li>Camera-ready: TBD</li>
+            <li>Workshop date: TBD</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-12 section-slab">
+      <div class="site-max mx-auto px-6 grid-two">
+        <div>
+          <div class="section-header reveal">
+            <div class="accent-rule"></div>
+            <h2 class="section-title">Who Should Submit</h2>
+          </div>
+          <p class="fade-text">We welcome submissions from researchers working in neuroprosthetics, neural interfaces, AI for neural data, and human–computer interaction with adaptive or interactive systems. Early-career researchers and PhD students are explicitly encouraged.</p>
+        </div>
+        <div>
+          <div class="section-header reveal">
+            <div class="accent-rule"></div>
+            <h2 class="section-title">Submission Types</h2>
+          </div>
+          <p class="fade-text">Submissions are 1–2 page single-column workshop papers (position papers, work-in-progress reports, or focused problem statements). Submissions are non-anonymized and should be uploaded via EasyChair (link below).</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-12">
+      <div class="site-max mx-auto px-6 grid-two">
+        <div>
+          <div class="section-header reveal">
+            <div class="accent-rule"></div>
+            <h2 class="section-title">Lightning Talks</h2>
+          </div>
+          <p class="fade-text">Accepted submissions will be presented as 5–10 minute lightning talks. This format supports broad participation while preserving time for structured discussion.</p>
+        </div>
+        <div>
+          <div class="section-header reveal">
+            <div class="accent-rule"></div>
+            <h2 class="section-title">Workshop Outcomes</h2>
+          </div>
+          <p class="fade-text">Accepted contributions directly feed into breakout discussions and the community-authored perspective &amp; opinion paper. The paper will be submitted to arXiv/bioRxiv with an option for a peer-reviewed extension.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-12 section-slab">
+      <div class="site-max mx-auto px-6 grid-two">
+        <div>
+          <div class="section-header reveal">
+            <div class="accent-rule"></div>
+            <h2 class="section-title">Recruitment and Reviewing</h2>
+          </div>
+          <p class="fade-text">Participants will be recruited through academic mailing lists (e.g., comp-neuro), direct invitations, and professional networks. Submissions will be reviewed by at least two organizers based on relevance, clarity, and contribution to workshop discussion.</p>
+        </div>
+        <div>
+          <div class="section-header reveal">
+            <div class="accent-rule"></div>
+            <h2 class="section-title">Inclusivity Statement</h2>
+          </div>
+          <p class="fade-text">We actively encourage early-career participation and exploratory submissions. Discussions will be moderated to ensure balanced participation and respectful exchange across disciplinary backgrounds and lived experiences.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-12">
+      <div class="site-max mx-auto px-6">
+        <div class="section-header reveal">
+          <div class="accent-rule"></div>
+          <h2 class="section-title">Submission Link</h2>
+          <p class="section-intro">EasyChair submission portal (placeholder).</p>
+        </div>
+        <a href="#" class="btn btn-primary">EasyChair Submission (TBD)</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="site-max mx-auto px-6 flex flex-col md:flex-row md:items-center md:justify-between gap-6">
+      <p class="text-sm">© <span id="year">2026</span> Neuroprosthetics From and Beyond Restoration Workshop</p>
+      <div class="footer-links">
+        <a href="submission.html">Submission</a>
+        <a href="organizers.html">Contact</a>
+        <a href="https://augmented-humans.org" target="_blank" rel="noopener">Conference site</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/app.js"></script>
+</body>
+</html>
